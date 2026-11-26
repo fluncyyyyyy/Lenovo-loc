@@ -1,0 +1,17 @@
+numpy>=1.26,<2
+PyYAML
+Pillow
+safetensors
+matplotlib
+scipy
+tqdm
+ftfy==6.1.1
+regex
+iopath>=0.1.10
+typing_extensions
+huggingface_hub
+einops
+pycocotools
+psutil
+timm>=1.0.17
+

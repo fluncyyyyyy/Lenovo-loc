@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(active_reloc_geometry LANGUAGES C CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(RTABMap REQUIRED COMPONENTS core)
+add_executable(active_reloc_geometry geometry.cpp)
+target_link_libraries(active_reloc_geometry PRIVATE rtabmap::core)
