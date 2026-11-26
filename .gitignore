@@ -1,0 +1,17 @@
+__pycache__/
+build/
+weights/
+third_party/
+maps/
+s1/
+*.db
+*.npz
+*.npy
+*.jpg
+*.png
+*.bag
+*.mcap
+*.pth
+*.safetensors
+*.tar
+*.tar.gz
